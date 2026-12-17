@@ -4,12 +4,12 @@ Home sola, en HTML/CSS/JS sin dependencias. Los links del menú y los botones de
 
 ## Estructura
 1. Hero: el escudo se dibuja en blanco, se rellena y baja "Club del Valle". Subtítulo de su web oficial.
-2. Un día en el club: mañana (tenis), mediodía (fogones), siesta (pileta), tarde (La Botera) y merienda (cantina).
+2. Nuestra historia (1946), primera sección después del hero.
 3. Deportes: fútbol, hockey, tenis, básquet y pádel. Los íconos se dibujan de izquierda a derecha.
 4. Colonia de verano.
 5. Salón de eventos.
 6. Las Barrancas Apart & Spa, con las promos que publica el club.
-7. Nuestra historia (1946) y valores.
+7. Disfrutá todo tu día en el club: tenis, fogones, pileta, La Botera y cantina.
 8. Cómo llegar.
 9. Hacete socio.
 
